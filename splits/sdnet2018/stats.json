@@ -1,0 +1,42 @@
+{
+  "total": 56092,
+  "normal": 47608,
+  "cracked": 8484,
+  "train_normal": 37713,
+  "test_normal": 9895,
+  "test_cracked": 1571,
+  "train_ratio": 0.8,
+  "seed": 0,
+  "split_by": "photo",
+  "photographs": {
+    "W": {
+      "photographs": 72,
+      "reference_photographs": 57,
+      "test_photographs": 15
+    },
+    "D": {
+      "photographs": 54,
+      "reference_photographs": 43,
+      "test_photographs": 11
+    },
+    "P": {
+      "photographs": 104,
+      "reference_photographs": 83,
+      "test_photographs": 21
+    }
+  },
+  "has_pixel_masks": false,
+  "image_stats": {
+    "width": {
+      "min": 256,
+      "max": 256,
+      "mean": 256
+    },
+    "height": {
+      "min": 256,
+      "max": 256,
+      "mean": 256
+    },
+    "sampled": 500
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "categories": [
+    "Casting",
+    "Ring",
+    "Screw",
+    "Cylinder"
+  ],
+  "train_normal": 4125,
+  "test_total": 1628,
+  "test_defective": 595,
+  "has_pixel_masks": true,
+  "mask_note": "COCO polygon annotations; manifest mask fields are null and vision_masks.py rasterises the polygons",
+  "image_stats": {
+    "width": {
+      "min": 1080,
+      "max": 2456,
+      "mean": 1696
+    },
+    "height": {
+      "min": 1024,
+      "max": 1440,
+      "mean": 1248
+    },
+    "sampled": 500
+  }
+}

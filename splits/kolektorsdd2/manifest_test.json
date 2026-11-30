@@ -1,0 +1,5022 @@
+[
+  {
+    "path": "test/20000.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20001.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20002.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20003.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20004.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20005.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20006.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20007.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20008.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20009.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20010.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20011.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20012.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20013.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20014.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20015.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20016.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20017.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20018.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20019.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20020.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20021.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20022.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20023.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20024.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20025.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20026.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20027.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20028.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20029.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20030.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20031.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20032.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20033.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20034.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20035.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20036.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20037.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20038.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20039.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20040.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20041.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20042.png",
+    "label": 1,
+    "mask": "test/20042_GT.png"
+  },
+  {
+    "path": "test/20043.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20044.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20045.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20046.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20047.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20048.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20049.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20050.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20051.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20052.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20053.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20054.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20055.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20056.png",
+    "label": 1,
+    "mask": "test/20056_GT.png"
+  },
+  {
+    "path": "test/20057.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20058.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20059.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20060.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20061.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20062.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20063.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20064.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20065.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20066.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20067.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20068.png",
+    "label": 1,
+    "mask": "test/20068_GT.png"
+  },
+  {
+    "path": "test/20069.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20070.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20071.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20072.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20073.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20074.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20075.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20076.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20077.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20078.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20079.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20080.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20081.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20082.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20083.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20084.png",
+    "label": 1,
+    "mask": "test/20084_GT.png"
+  },
+  {
+    "path": "test/20085.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20086.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20087.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20088.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20089.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20090.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20091.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20092.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20093.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20094.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20095.png",
+    "label": 1,
+    "mask": "test/20095_GT.png"
+  },
+  {
+    "path": "test/20096.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20097.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20098.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20099.png",
+    "label": 1,
+    "mask": "test/20099_GT.png"
+  },
+  {
+    "path": "test/20100.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20101.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20102.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20103.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20104.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20105.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20106.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20107.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20108.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20109.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20110.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20111.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20112.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20113.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20114.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20115.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20116.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20117.png",
+    "label": 1,
+    "mask": "test/20117_GT.png"
+  },
+  {
+    "path": "test/20118.png",
+    "label": 1,
+    "mask": "test/20118_GT.png"
+  },
+  {
+    "path": "test/20119.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20120.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20121.png",
+    "label": 1,
+    "mask": "test/20121_GT.png"
+  },
+  {
+    "path": "test/20122.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20123.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20124.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20125.png",
+    "label": 1,
+    "mask": "test/20125_GT.png"
+  },
+  {
+    "path": "test/20126.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20127.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20128.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20129.png",
+    "label": 1,
+    "mask": "test/20129_GT.png"
+  },
+  {
+    "path": "test/20130.png",
+    "label": 1,
+    "mask": "test/20130_GT.png"
+  },
+  {
+    "path": "test/20131.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20132.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20133.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20134.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20135.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20136.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20137.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20138.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20139.png",
+    "label": 1,
+    "mask": "test/20139_GT.png"
+  },
+  {
+    "path": "test/20140.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20141.png",
+    "label": 1,
+    "mask": "test/20141_GT.png"
+  },
+  {
+    "path": "test/20142.png",
+    "label": 1,
+    "mask": "test/20142_GT.png"
+  },
+  {
+    "path": "test/20143.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20144.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20145.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20146.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20147.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20148.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20149.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20150.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20151.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20152.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20153.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20154.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20155.png",
+    "label": 1,
+    "mask": "test/20155_GT.png"
+  },
+  {
+    "path": "test/20156.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20157.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20158.png",
+    "label": 1,
+    "mask": "test/20158_GT.png"
+  },
+  {
+    "path": "test/20159.png",
+    "label": 1,
+    "mask": "test/20159_GT.png"
+  },
+  {
+    "path": "test/20160.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20161.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20162.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20163.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20164.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20165.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20166.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20167.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20168.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20169.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20170.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20171.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20172.png",
+    "label": 1,
+    "mask": "test/20172_GT.png"
+  },
+  {
+    "path": "test/20173.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20174.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20175.png",
+    "label": 1,
+    "mask": "test/20175_GT.png"
+  },
+  {
+    "path": "test/20176.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20177.png",
+    "label": 1,
+    "mask": "test/20177_GT.png"
+  },
+  {
+    "path": "test/20178.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20179.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20180.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20181.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20182.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20183.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20184.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20185.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20186.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20187.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20188.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20189.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20190.png",
+    "label": 1,
+    "mask": "test/20190_GT.png"
+  },
+  {
+    "path": "test/20191.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20192.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20193.png",
+    "label": 1,
+    "mask": "test/20193_GT.png"
+  },
+  {
+    "path": "test/20194.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20195.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20196.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20197.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20198.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20199.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20200.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20201.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20202.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20203.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20204.png",
+    "label": 1,
+    "mask": "test/20204_GT.png"
+  },
+  {
+    "path": "test/20205.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20206.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20207.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20208.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20209.png",
+    "label": 1,
+    "mask": "test/20209_GT.png"
+  },
+  {
+    "path": "test/20210.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20211.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20212.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20213.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20214.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20215.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20216.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20217.png",
+    "label": 1,
+    "mask": "test/20217_GT.png"
+  },
+  {
+    "path": "test/20218.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20219.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20220.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20221.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20222.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20223.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20224.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20225.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20226.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20227.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20228.png",
+    "label": 1,
+    "mask": "test/20228_GT.png"
+  },
+  {
+    "path": "test/20229.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20230.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20231.png",
+    "label": 1,
+    "mask": "test/20231_GT.png"
+  },
+  {
+    "path": "test/20232.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20233.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20234.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20235.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20236.png",
+    "label": 1,
+    "mask": "test/20236_GT.png"
+  },
+  {
+    "path": "test/20237.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20238.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20239.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20240.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20241.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20242.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20243.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20244.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20245.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20246.png",
+    "label": 1,
+    "mask": "test/20246_GT.png"
+  },
+  {
+    "path": "test/20247.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20248.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20249.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20250.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20251.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20252.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20253.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20254.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20255.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20256.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20257.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20258.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20259.png",
+    "label": 1,
+    "mask": "test/20259_GT.png"
+  },
+  {
+    "path": "test/20260.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20261.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20262.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20263.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20264.png",
+    "label": 1,
+    "mask": "test/20264_GT.png"
+  },
+  {
+    "path": "test/20265.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20266.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20267.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20268.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20269.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20270.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20271.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20272.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20273.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20274.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20275.png",
+    "label": 1,
+    "mask": "test/20275_GT.png"
+  },
+  {
+    "path": "test/20276.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20277.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20278.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20279.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20280.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20281.png",
+    "label": 1,
+    "mask": "test/20281_GT.png"
+  },
+  {
+    "path": "test/20282.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20283.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20284.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20285.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20286.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20287.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20288.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20289.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20290.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20291.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20292.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20293.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20294.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20295.png",
+    "label": 1,
+    "mask": "test/20295_GT.png"
+  },
+  {
+    "path": "test/20296.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20297.png",
+    "label": 1,
+    "mask": "test/20297_GT.png"
+  },
+  {
+    "path": "test/20298.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20299.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20300.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20301.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20302.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20303.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20304.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20305.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20306.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20307.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20308.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20309.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20310.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20311.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20312.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20313.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20314.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20315.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20316.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20317.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20318.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20319.png",
+    "label": 1,
+    "mask": "test/20319_GT.png"
+  },
+  {
+    "path": "test/20320.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20321.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20322.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20323.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20324.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20325.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20326.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20327.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20328.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20329.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20330.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20331.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20332.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20333.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20334.png",
+    "label": 1,
+    "mask": "test/20334_GT.png"
+  },
+  {
+    "path": "test/20335.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20336.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20337.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20338.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20339.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20340.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20341.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20342.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20343.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20344.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20345.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20346.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20347.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20348.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20349.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20350.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20351.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20352.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20353.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20354.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20355.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20356.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20357.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20358.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20359.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20360.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20361.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20362.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20363.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20364.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20365.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20366.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20367.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20368.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20369.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20370.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20371.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20372.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20373.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20374.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20375.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20376.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20377.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20378.png",
+    "label": 1,
+    "mask": "test/20378_GT.png"
+  },
+  {
+    "path": "test/20379.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20380.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20381.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20382.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20383.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20384.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20385.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20386.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20387.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20388.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20389.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20390.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20391.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20392.png",
+    "label": 1,
+    "mask": "test/20392_GT.png"
+  },
+  {
+    "path": "test/20393.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20394.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20395.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20396.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20397.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20398.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20399.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20400.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20401.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20402.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20403.png",
+    "label": 1,
+    "mask": "test/20403_GT.png"
+  },
+  {
+    "path": "test/20404.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20405.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20406.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20407.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20408.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20409.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20410.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20411.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20412.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20413.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20414.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20415.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20416.png",
+    "label": 1,
+    "mask": "test/20416_GT.png"
+  },
+  {
+    "path": "test/20417.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20418.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20419.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20420.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20421.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20422.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20423.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20424.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20425.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20426.png",
+    "label": 1,
+    "mask": "test/20426_GT.png"
+  },
+  {
+    "path": "test/20427.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20428.png",
+    "label": 1,
+    "mask": "test/20428_GT.png"
+  },
+  {
+    "path": "test/20429.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20430.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20431.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20432.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20433.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20434.png",
+    "label": 1,
+    "mask": "test/20434_GT.png"
+  },
+  {
+    "path": "test/20435.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20436.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20437.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20438.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20439.png",
+    "label": 1,
+    "mask": "test/20439_GT.png"
+  },
+  {
+    "path": "test/20440.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20441.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20442.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20443.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20444.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20445.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20446.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20447.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20448.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20449.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20450.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20451.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20452.png",
+    "label": 1,
+    "mask": "test/20452_GT.png"
+  },
+  {
+    "path": "test/20453.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20454.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20455.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20456.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20457.png",
+    "label": 1,
+    "mask": "test/20457_GT.png"
+  },
+  {
+    "path": "test/20458.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20459.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20460.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20461.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20462.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20463.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20464.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20465.png",
+    "label": 1,
+    "mask": "test/20465_GT.png"
+  },
+  {
+    "path": "test/20466.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20467.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20468.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20469.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20470.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20471.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20472.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20473.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20474.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20475.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20476.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20477.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20478.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20479.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20480.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20481.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20482.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20483.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20484.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20485.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20486.png",
+    "label": 1,
+    "mask": "test/20486_GT.png"
+  },
+  {
+    "path": "test/20487.png",
+    "label": 1,
+    "mask": "test/20487_GT.png"
+  },
+  {
+    "path": "test/20488.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20489.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20490.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20491.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20492.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20493.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20494.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20495.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20496.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20497.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20498.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20499.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20500.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20501.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20502.png",
+    "label": 1,
+    "mask": "test/20502_GT.png"
+  },
+  {
+    "path": "test/20503.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20504.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20505.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20506.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20507.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20508.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20509.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20510.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20511.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20512.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20513.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20514.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20515.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20516.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20517.png",
+    "label": 1,
+    "mask": "test/20517_GT.png"
+  },
+  {
+    "path": "test/20518.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20519.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20520.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20521.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20522.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20523.png",
+    "label": 1,
+    "mask": "test/20523_GT.png"
+  },
+  {
+    "path": "test/20524.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20525.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20526.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20527.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20528.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20529.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20530.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20531.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20532.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20533.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20534.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20535.png",
+    "label": 1,
+    "mask": "test/20535_GT.png"
+  },
+  {
+    "path": "test/20536.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20537.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20538.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20539.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20540.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20541.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20542.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20543.png",
+    "label": 1,
+    "mask": "test/20543_GT.png"
+  },
+  {
+    "path": "test/20544.png",
+    "label": 1,
+    "mask": "test/20544_GT.png"
+  },
+  {
+    "path": "test/20545.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20546.png",
+    "label": 1,
+    "mask": "test/20546_GT.png"
+  },
+  {
+    "path": "test/20547.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20548.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20549.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20550.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20551.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20552.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20553.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20554.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20555.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20556.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20557.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20558.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20559.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20560.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20561.png",
+    "label": 1,
+    "mask": "test/20561_GT.png"
+  },
+  {
+    "path": "test/20562.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20563.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20564.png",
+    "label": 1,
+    "mask": "test/20564_GT.png"
+  },
+  {
+    "path": "test/20565.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20566.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20567.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20568.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20569.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20570.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20571.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20572.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20573.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20574.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20575.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20576.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20577.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20578.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20579.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20580.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20581.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20582.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20583.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20584.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20585.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20586.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20587.png",
+    "label": 1,
+    "mask": "test/20587_GT.png"
+  },
+  {
+    "path": "test/20588.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20589.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20590.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20591.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20592.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20593.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20594.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20595.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20596.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20597.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20598.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20599.png",
+    "label": 1,
+    "mask": "test/20599_GT.png"
+  },
+  {
+    "path": "test/20600.png",
+    "label": 1,
+    "mask": "test/20600_GT.png"
+  },
+  {
+    "path": "test/20601.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20602.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20603.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20604.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20605.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20606.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20607.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20608.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20609.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20610.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20611.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20612.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20613.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20614.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20615.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20616.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20617.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20618.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20619.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20620.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20621.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20622.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20623.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20624.png",
+    "label": 1,
+    "mask": "test/20624_GT.png"
+  },
+  {
+    "path": "test/20625.png",
+    "label": 1,
+    "mask": "test/20625_GT.png"
+  },
+  {
+    "path": "test/20626.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20627.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20628.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20629.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20630.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20631.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20632.png",
+    "label": 1,
+    "mask": "test/20632_GT.png"
+  },
+  {
+    "path": "test/20633.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20634.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20635.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20636.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20637.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20638.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20639.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20640.png",
+    "label": 1,
+    "mask": "test/20640_GT.png"
+  },
+  {
+    "path": "test/20641.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20642.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20643.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20644.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20645.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20646.png",
+    "label": 1,
+    "mask": "test/20646_GT.png"
+  },
+  {
+    "path": "test/20647.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20648.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20649.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20650.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20651.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20652.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20653.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20654.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20655.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20656.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20657.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20658.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20659.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20660.png",
+    "label": 1,
+    "mask": "test/20660_GT.png"
+  },
+  {
+    "path": "test/20661.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20662.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20663.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20664.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20665.png",
+    "label": 1,
+    "mask": "test/20665_GT.png"
+  },
+  {
+    "path": "test/20666.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20667.png",
+    "label": 1,
+    "mask": "test/20667_GT.png"
+  },
+  {
+    "path": "test/20668.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20669.png",
+    "label": 1,
+    "mask": "test/20669_GT.png"
+  },
+  {
+    "path": "test/20670.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20671.png",
+    "label": 1,
+    "mask": "test/20671_GT.png"
+  },
+  {
+    "path": "test/20672.png",
+    "label": 1,
+    "mask": "test/20672_GT.png"
+  },
+  {
+    "path": "test/20673.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20674.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20675.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20676.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20677.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20678.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20679.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20680.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20681.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20682.png",
+    "label": 1,
+    "mask": "test/20682_GT.png"
+  },
+  {
+    "path": "test/20683.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20684.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20685.png",
+    "label": 1,
+    "mask": "test/20685_GT.png"
+  },
+  {
+    "path": "test/20686.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20687.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20688.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20689.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20690.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20691.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20692.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20693.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20694.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20695.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20696.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20697.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20698.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20699.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20700.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20701.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20702.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20703.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20704.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20705.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20706.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20707.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20708.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20709.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20710.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20711.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20712.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20713.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20714.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20715.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20716.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20717.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20718.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20719.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20720.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20721.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20722.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20723.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20724.png",
+    "label": 1,
+    "mask": "test/20724_GT.png"
+  },
+  {
+    "path": "test/20725.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20726.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20727.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20728.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20729.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20730.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20731.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20732.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20733.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20734.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20735.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20736.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20737.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20738.png",
+    "label": 1,
+    "mask": "test/20738_GT.png"
+  },
+  {
+    "path": "test/20739.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20740.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20741.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20742.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20743.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20744.png",
+    "label": 1,
+    "mask": "test/20744_GT.png"
+  },
+  {
+    "path": "test/20745.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20746.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20747.png",
+    "label": 1,
+    "mask": "test/20747_GT.png"
+  },
+  {
+    "path": "test/20748.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20749.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20750.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20751.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20752.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20753.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20754.png",
+    "label": 1,
+    "mask": "test/20754_GT.png"
+  },
+  {
+    "path": "test/20755.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20756.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20757.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20758.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20759.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20760.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20761.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20762.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20763.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20764.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20765.png",
+    "label": 1,
+    "mask": "test/20765_GT.png"
+  },
+  {
+    "path": "test/20766.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20767.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20768.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20769.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20770.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20771.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20772.png",
+    "label": 1,
+    "mask": "test/20772_GT.png"
+  },
+  {
+    "path": "test/20773.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20774.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20775.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20776.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20777.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20778.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20779.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20780.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20781.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20782.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20783.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20784.png",
+    "label": 1,
+    "mask": "test/20784_GT.png"
+  },
+  {
+    "path": "test/20785.png",
+    "label": 1,
+    "mask": "test/20785_GT.png"
+  },
+  {
+    "path": "test/20786.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20787.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20788.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20789.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20790.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20791.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20792.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20793.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20794.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20795.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20796.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20797.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20798.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20799.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20800.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20801.png",
+    "label": 1,
+    "mask": "test/20801_GT.png"
+  },
+  {
+    "path": "test/20802.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20803.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20804.png",
+    "label": 1,
+    "mask": "test/20804_GT.png"
+  },
+  {
+    "path": "test/20805.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20806.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20807.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20808.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20809.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20810.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20811.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20812.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20813.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20814.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20815.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20816.png",
+    "label": 1,
+    "mask": "test/20816_GT.png"
+  },
+  {
+    "path": "test/20817.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20818.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20819.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20820.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20821.png",
+    "label": 1,
+    "mask": "test/20821_GT.png"
+  },
+  {
+    "path": "test/20822.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20823.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20824.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20825.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20826.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20827.png",
+    "label": 1,
+    "mask": "test/20827_GT.png"
+  },
+  {
+    "path": "test/20828.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20829.png",
+    "label": 1,
+    "mask": "test/20829_GT.png"
+  },
+  {
+    "path": "test/20830.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20831.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20832.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20833.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20834.png",
+    "label": 1,
+    "mask": "test/20834_GT.png"
+  },
+  {
+    "path": "test/20835.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20836.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20837.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20838.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20839.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20840.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20841.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20842.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20843.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20844.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20845.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20846.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20847.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20848.png",
+    "label": 1,
+    "mask": "test/20848_GT.png"
+  },
+  {
+    "path": "test/20849.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20850.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20851.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20852.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20853.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20854.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20855.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20856.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20857.png",
+    "label": 1,
+    "mask": "test/20857_GT.png"
+  },
+  {
+    "path": "test/20858.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20859.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20860.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20861.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20862.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20863.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20864.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20865.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20866.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20867.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20868.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20869.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20870.png",
+    "label": 1,
+    "mask": "test/20870_GT.png"
+  },
+  {
+    "path": "test/20871.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20872.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20873.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20874.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20875.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20876.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20877.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20878.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20879.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20880.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20881.png",
+    "label": 1,
+    "mask": "test/20881_GT.png"
+  },
+  {
+    "path": "test/20882.png",
+    "label": 1,
+    "mask": "test/20882_GT.png"
+  },
+  {
+    "path": "test/20883.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20884.png",
+    "label": 1,
+    "mask": "test/20884_GT.png"
+  },
+  {
+    "path": "test/20885.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20886.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20887.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20888.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20889.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20890.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20891.png",
+    "label": 1,
+    "mask": "test/20891_GT.png"
+  },
+  {
+    "path": "test/20892.png",
+    "label": 1,
+    "mask": "test/20892_GT.png"
+  },
+  {
+    "path": "test/20893.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20894.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20895.png",
+    "label": 1,
+    "mask": "test/20895_GT.png"
+  },
+  {
+    "path": "test/20896.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20897.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20898.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20899.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20900.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20901.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20902.png",
+    "label": 1,
+    "mask": "test/20902_GT.png"
+  },
+  {
+    "path": "test/20903.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20904.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20905.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20906.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20907.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20908.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20909.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20910.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20911.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20912.png",
+    "label": 1,
+    "mask": "test/20912_GT.png"
+  },
+  {
+    "path": "test/20913.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20914.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20915.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20916.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20917.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20918.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20919.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20920.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20921.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20922.png",
+    "label": 1,
+    "mask": "test/20922_GT.png"
+  },
+  {
+    "path": "test/20923.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20924.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20925.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20926.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20927.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20928.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20929.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20930.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20931.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20932.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20933.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20934.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20935.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20936.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20937.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20938.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20939.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20940.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20941.png",
+    "label": 1,
+    "mask": "test/20941_GT.png"
+  },
+  {
+    "path": "test/20942.png",
+    "label": 1,
+    "mask": "test/20942_GT.png"
+  },
+  {
+    "path": "test/20943.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20944.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20945.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20946.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20947.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20948.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20949.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20950.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20951.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20952.png",
+    "label": 1,
+    "mask": "test/20952_GT.png"
+  },
+  {
+    "path": "test/20953.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20954.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20955.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20956.png",
+    "label": 1,
+    "mask": "test/20956_GT.png"
+  },
+  {
+    "path": "test/20957.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20958.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20959.png",
+    "label": 1,
+    "mask": "test/20959_GT.png"
+  },
+  {
+    "path": "test/20960.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20961.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20962.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20963.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20964.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20965.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20966.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20967.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20968.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20969.png",
+    "label": 1,
+    "mask": "test/20969_GT.png"
+  },
+  {
+    "path": "test/20970.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20971.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20972.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20973.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20974.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20975.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20976.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20977.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20978.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20979.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20980.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20981.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20982.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20983.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20984.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20985.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20986.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20987.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20988.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20989.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20990.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20991.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20992.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20993.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20994.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20995.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20996.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20997.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20998.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/20999.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/21000.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/21001.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/21002.png",
+    "label": 0,
+    "mask": null
+  },
+  {
+    "path": "test/21003.png",
+    "label": 0,
+    "mask": null
+  }
+]

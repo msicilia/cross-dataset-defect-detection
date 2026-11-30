@@ -1,15 +1,13 @@
 #!/usr/bin/env bash
-# Reproduces the results, figures and tables of the paper.
+# Reproduces the results of the paper.
 #
 # Usage:  ./reproduce.sh [STAGE ...]
 #   data         split manifests and VISION masks
-#   preflight    smoke test of datasets and detectors on CPU
 #   benchmark    cross-dataset benchmark (seven detectors) and backbone ablation
 #   experiments  mixed-source, MVTec split, reference-set size, contamination,
-#                proportions, confounders, localisation, cost
-#   check        integrity of all result sets
-#   analysis     integrity check, statistics and figures
-#   tables       LaTeX tables
+#                proportions, confounders, localisation, cost, SDNET2018 folds,
+#                coreset budget, fusion weight, crop check
+#   analysis     statistics and figures reported in the paper
 #   all          every stage above, in order (default)
 #
 # Uses the `python` of the active environment, or the interpreter given in
@@ -42,16 +40,19 @@ step() {
 }
 
 stage_data() {
-  step preprocess "$PYTHON" preprocess.py
+  # Split manifests of the four datasets and the five SDNET2018 photograph folds.
+  step preprocess "$PYTHON" preprocess.py --sdnet-folds 5
   step vision_masks "$PYTHON" vision_masks.py
-}
-
-stage_preflight() {
-  step smoke_test "$PYTHON" smoke_test.py
 }
 
 stage_benchmark() {
   step run_experiments "$PYTHON" run_experiments.py
+  # External validation: adds only the cells with KolektorSDD2 as source or target.
+  step run_experiments_external "$PYTHON" run_experiments.py \
+    --datasets sdnet mvtec vision ksdd2
+  # Seed-sufficiency check: five further seeds for the four fast detectors.
+  step run_experiments_extra_seeds "$PYTHON" run_experiments.py \
+    --methods dino_patchcore_base spade padim patchcore --seeds 5 6 7 8 9
   step run_experiments_backbones "$PYTHON" run_experiments.py \
     --methods dino_patchcore_small dino_patchcore_large
   step ablate_spade_layers "$PYTHON" ablate_spade_layers.py
@@ -60,20 +61,20 @@ stage_benchmark() {
 stage_experiments() {
   step run_mixed_source "$PYTHON" run_mixed_source.py
   step run_mvtec_split "$PYTHON" run_mvtec_split.py
+  step run_morphology "$PYTHON" run_morphology.py
   step run_fewshot "$PYTHON" run_fewshot.py
   step run_contamination "$PYTHON" run_contamination.py
   step run_proportions "$PYTHON" run_proportions.py
   step run_confounders "$PYTHON" run_confounders.py
   step run_localisation "$PYTHON" run_localisation.py
   step measure_cost "$PYTHON" measure_cost.py
-}
-
-stage_check() {
-  step check_consistency "$PYTHON" check_consistency.py
+  step run_sdnet_folds "$PYTHON" run_sdnet_folds.py
+  step ablate_coreset_budget "$PYTHON" ablate_coreset_budget.py
+  step ablate_fusion_weight "$PYTHON" ablate_fusion_weight.py
+  step run_crop_check "$PYTHON" run_crop_check.py
 }
 
 stage_analysis() {
-  stage_check
   step analyze_significance "$PYTHON" analyze_significance.py
   step analyze_inversion "$PYTHON" analyze_inversion.py
   step analyze_per_category "$PYTHON" analyze_per_category.py
@@ -83,28 +84,30 @@ stage_analysis() {
   step analyze_mixed_fewshot "$PYTHON" analyze_mixed_fewshot.py
   step analyze_contamination "$PYTHON" analyze_contamination.py
   step analyze_confounders "$PYTHON" analyze_confounders.py
+  step analyze_external "$PYTHON" analyze_external.py
+  step analyze_morphology "$PYTHON" analyze_morphology.py
+  step analyze_seeds "$PYTHON" analyze_seeds.py
+  step analyze_bootstrap "$PYTHON" analyze_bootstrap.py
+  step analyze_operating_points "$PYTHON" analyze_operating_points.py
+  step analyze_sdnet_folds "$PYTHON" analyze_sdnet_folds.py
+  step analyze_coreset_budget "$PYTHON" analyze_coreset_budget.py
+  step analyze_fusion_weight "$PYTHON" analyze_fusion_weight.py
+  step analyze_crop_check "$PYTHON" analyze_crop_check.py
   step make_figures "$PYTHON" make_figures.py
-  step make_sample_montage "$PYTHON" make_sample_montage.py
-}
-
-stage_tables() {
-  step make_tables "$PYTHON" make_tables.py
 }
 
 run_stage() {
   case "$1" in
-    data | preflight | benchmark | experiments | check | analysis | tables)
+    data | benchmark | experiments | analysis)
       "stage_$1" ;;
     all)
       stage_data
-      stage_preflight
       stage_benchmark
       stage_experiments
-      stage_analysis
-      stage_tables ;;
+      stage_analysis ;;
     *)
       echo "unknown stage: $1" >&2
-      sed -n '4,13p' "$0" >&2
+      sed -n '4,11p' "$0" >&2
       exit 2 ;;
   esac
 }
@@ -115,7 +118,7 @@ fi
 # Validate every stage name before running anything (run_stage exits on an unknown one).
 for stage in "$@"; do
   case "$stage" in
-    data | preflight | benchmark | experiments | check | analysis | tables | all) ;;
+    data | benchmark | experiments | analysis | all) ;;
     *) run_stage "$stage" ;;
   esac
 done

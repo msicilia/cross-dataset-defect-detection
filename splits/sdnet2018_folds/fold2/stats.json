@@ -1,0 +1,77 @@
+{
+  "fold": 2,
+  "n_folds": 5,
+  "seed": 0,
+  "split_by": "photo",
+  "source_root": "data/sdnet2018",
+  "train_normal": 37857,
+  "test_normal": 9751,
+  "test_cracked": 1723,
+  "photographs": {
+    "W": {
+      "photographs": 72,
+      "test_photographs": 15,
+      "test_photograph_ids": [
+        "W/7072",
+        "W/7086",
+        "W/7089",
+        "W/7090",
+        "W/7094",
+        "W/7096",
+        "W/7097",
+        "W/7098",
+        "W/7099",
+        "W/7104",
+        "W/7110",
+        "W/7113",
+        "W/7119",
+        "W/7128",
+        "W/7135"
+      ]
+    },
+    "D": {
+      "photographs": 54,
+      "test_photographs": 11,
+      "test_photograph_ids": [
+        "D/7002",
+        "D/7003",
+        "D/7009",
+        "D/7012",
+        "D/7023",
+        "D/7027",
+        "D/7034",
+        "D/7037",
+        "D/7046",
+        "D/7052",
+        "D/7053"
+      ]
+    },
+    "P": {
+      "photographs": 104,
+      "test_photographs": 21,
+      "test_photograph_ids": [
+        "P/002",
+        "P/007",
+        "P/017",
+        "P/020",
+        "P/023",
+        "P/028",
+        "P/030",
+        "P/033",
+        "P/040",
+        "P/042",
+        "P/044",
+        "P/047",
+        "P/052",
+        "P/056",
+        "P/060",
+        "P/061",
+        "P/070",
+        "P/072",
+        "P/080",
+        "P/096",
+        "P/102"
+      ]
+    }
+  }
+}

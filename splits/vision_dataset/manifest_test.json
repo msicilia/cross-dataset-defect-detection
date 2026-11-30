@@ -1,0 +1,9770 @@
+[
+  {
+    "path": "Casting/inference/000122.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000125.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000127.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000133.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000134.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000135.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000140.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000146.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000155.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000158.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000159.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000167.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000179.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000184.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000185.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000188.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000193.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000194.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000195.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000198.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000203.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000223.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000226.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000227.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000228.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000234.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000238.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000240.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000243.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000258.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000264.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000268.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000272.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000276.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000278.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000279.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000280.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000290.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000294.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000298.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000299.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000302.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000313.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000328.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000336.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000339.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000342.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000357.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000368.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000373.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000379.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000380.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000384.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000390.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000393.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000397.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000400.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000401.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000406.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000419.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000420.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000421.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000432.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000434.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000446.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000447.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000449.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000452.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000453.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000455.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000458.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000459.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000462.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000463.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000472.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000474.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000477.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000481.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000485.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000487.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000521.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000533.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000534.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000541.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000549.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000550.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000554.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000557.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000559.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000566.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000574.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000580.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000590.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000598.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000603.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000627.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000634.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000640.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000643.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000646.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000652.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000654.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000655.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000660.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000661.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000668.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000677.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000684.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000685.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000686.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000691.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000693.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000701.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000703.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000709.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000716.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000724.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000727.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000738.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000743.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000747.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000750.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000756.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000758.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000762.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000785.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000793.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000797.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000807.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000808.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000811.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000823.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000827.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000828.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000833.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000836.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000838.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000843.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000850.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000852.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000854.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000857.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000859.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000869.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000871.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000875.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000877.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000879.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000881.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000885.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000887.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000893.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000901.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000904.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000916.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000922.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000935.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000937.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000945.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000952.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000957.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000963.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000965.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000969.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000970.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000974.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000975.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000983.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000984.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000985.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/000994.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001003.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001016.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001019.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001023.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001024.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001032.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001036.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001037.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001040.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001042.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001044.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001049.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001056.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001063.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001064.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001082.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001087.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001089.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001097.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001098.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001099.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001101.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001107.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001113.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001117.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001119.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001126.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001127.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001134.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001135.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001138.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001139.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001165.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001171.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001175.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001180.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001185.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001204.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001207.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001208.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001216.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001217.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001220.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001222.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001228.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001233.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001250.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001253.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001258.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001265.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001270.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001271.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001275.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001284.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001291.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001297.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001309.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001312.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001317.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001318.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001323.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001325.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001329.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001336.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001337.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001340.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001345.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001346.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001351.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001353.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001355.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001362.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001366.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001372.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001379.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001381.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001383.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001387.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001392.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001395.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001404.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001406.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001407.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001417.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001430.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001439.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001444.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001447.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001450.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001452.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001460.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001464.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001471.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001474.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001476.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001478.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001480.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001482.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001484.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001485.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001491.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001494.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001500.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001501.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001514.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001518.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001524.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001527.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001528.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001538.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001545.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001546.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001553.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001555.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001563.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001564.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001573.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001574.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001581.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001588.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001589.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001595.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001597.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001609.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001613.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001614.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001624.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001625.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001626.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001629.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001634.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001637.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001638.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001640.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001642.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001646.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001648.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001649.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001665.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001667.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001673.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001678.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001695.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001702.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001705.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001707.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001709.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001710.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001720.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001726.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001735.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001736.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001744.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001749.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001752.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001753.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001760.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001762.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001766.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001768.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001771.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001772.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001780.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001781.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001782.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001784.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001792.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001793.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001798.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001799.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001801.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001807.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001816.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001827.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001830.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001833.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001836.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001838.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001839.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/inference/001847.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000000.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000001.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000002.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000003.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000004.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000005.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000006.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000007.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000008.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000009.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000010.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000011.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000012.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000013.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000014.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000015.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000016.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000017.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000018.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000019.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000020.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000021.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000022.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000023.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000024.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000025.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000026.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000027.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000028.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000029.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000030.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000031.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000032.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000033.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000034.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000035.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000036.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000037.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000038.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000039.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000040.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000041.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000042.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000043.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000044.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000045.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000046.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000047.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000048.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000049.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000050.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000051.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000052.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/train/000053.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000054.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000055.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000056.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000057.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000058.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000059.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000060.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000061.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000062.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000063.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000064.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000065.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000066.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000067.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000068.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000069.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000070.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000071.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000072.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000073.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000074.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000075.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000076.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000077.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000078.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000079.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000080.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000081.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000082.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000083.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000084.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000085.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000086.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000087.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000088.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000089.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000090.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000091.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000092.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000093.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000094.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000095.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000096.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000097.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000098.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000099.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000100.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000101.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000102.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000103.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Casting/val/000104.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Casting"
+  },
+  {
+    "path": "Ring/inference/000096.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000109.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000119.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000121.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000125.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000127.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000129.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000135.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000138.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000139.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000140.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000142.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000145.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000157.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000158.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000159.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000171.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000178.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000181.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000187.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000189.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000194.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000199.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000206.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000208.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000210.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000212.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000216.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000217.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000230.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000247.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000248.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000249.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000250.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000253.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000255.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000262.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000269.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000270.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000271.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000273.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000275.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000276.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000285.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000289.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000292.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000294.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000295.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000313.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000318.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000325.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000334.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000338.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000344.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000361.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000363.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000369.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000382.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000383.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000387.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000390.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000400.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000406.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000407.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000420.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000422.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000423.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000426.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000434.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000435.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000436.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000437.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000443.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000448.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000454.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000455.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000460.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000465.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000481.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000485.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000486.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000488.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000494.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000498.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000514.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000516.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000518.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000519.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000523.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000537.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000542.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000545.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/inference/000548.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000000.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000001.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000002.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000003.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000004.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000005.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000006.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000007.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000008.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000009.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000010.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000011.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000012.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000013.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000014.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000015.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000016.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000017.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000018.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000019.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000020.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000021.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000022.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000023.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000024.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000025.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000026.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000027.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000028.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000029.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000030.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000031.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000032.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000033.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000034.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000035.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000036.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000037.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000038.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000039.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000040.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000041.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000042.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000043.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/train/000044.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000045.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000046.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000047.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000048.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000049.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000050.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000051.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000052.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000053.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000054.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000055.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000056.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000057.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000058.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000059.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000060.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000061.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000062.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000063.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000064.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000065.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000066.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000067.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000068.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000069.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000070.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000071.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000072.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000073.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000074.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000075.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000076.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000077.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000078.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000079.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000080.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000081.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000082.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000083.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000084.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000085.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Ring/val/000086.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Ring"
+  },
+  {
+    "path": "Screw/inference/000122.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000136.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000145.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000147.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000156.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000157.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000163.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000169.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000187.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000196.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000197.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000199.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000205.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000210.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000218.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000220.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000223.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000228.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000231.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000241.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000244.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000245.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000252.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000259.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000260.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000261.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000264.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000284.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000287.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000290.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000292.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000301.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000303.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000319.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000328.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000329.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000330.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000336.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000338.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000342.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000345.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000346.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000358.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000362.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000363.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000365.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000379.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000387.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000390.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000391.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000397.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000404.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000413.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000415.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000419.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000430.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000433.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000434.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000436.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000441.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000446.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000457.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000463.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000464.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000465.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000469.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000472.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000476.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000478.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000485.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000488.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000491.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000494.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000495.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000496.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000503.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000507.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000513.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000522.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000526.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000528.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000537.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000538.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000540.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000560.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000565.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000566.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000573.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000574.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000575.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000578.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000591.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000595.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000600.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000611.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000621.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000627.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000638.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000639.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000648.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000653.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000654.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000662.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000668.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000682.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000685.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000687.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000697.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000707.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000712.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000725.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000731.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000732.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000738.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000739.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000741.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000744.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000752.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000754.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000755.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000758.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000759.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000763.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000766.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000772.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000776.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000779.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000780.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000783.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000786.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000789.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000791.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000793.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000797.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000801.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000805.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000809.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000810.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000811.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000817.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000819.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000823.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000831.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000834.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000836.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000841.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000843.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000845.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000856.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000858.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000859.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000863.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000864.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000865.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000866.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000876.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000878.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000886.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000891.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000898.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000903.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000905.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000909.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000917.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000918.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000920.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000921.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000925.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000933.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000935.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000937.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000938.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000953.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000963.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000964.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000975.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000987.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/000989.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001006.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001010.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001015.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001019.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001022.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001024.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001038.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001044.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001046.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001049.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001050.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001053.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001054.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001056.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001065.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001068.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001073.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001075.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001077.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001084.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001086.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001090.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001093.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001094.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001099.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001102.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001120.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001132.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001134.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001139.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001142.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001143.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001144.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001152.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001155.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001161.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001167.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001168.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001169.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001172.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001175.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001184.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001185.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001186.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001187.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001193.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001196.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001198.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001200.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001206.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001215.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001219.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001222.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001225.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001232.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001235.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001238.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001242.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001262.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001264.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001269.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001276.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001287.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001298.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001300.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001313.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001315.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001316.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001320.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001331.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001341.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001342.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001345.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001347.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001350.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001353.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001354.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001355.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001358.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001360.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001361.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001363.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001373.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001386.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001387.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001390.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001407.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001410.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001437.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001440.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001441.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001453.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001481.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001483.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001484.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001485.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001488.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001489.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001490.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001491.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001493.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001502.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001506.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001508.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001513.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001521.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001524.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001530.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001539.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001548.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001554.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001558.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001564.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001565.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001573.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001596.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001602.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001603.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001605.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001616.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001618.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001619.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001621.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001626.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001627.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001629.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001636.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001640.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001642.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001649.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001652.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001655.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001658.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001662.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001663.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001668.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001679.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001686.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001687.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001691.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001695.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001702.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001717.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001720.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001727.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001736.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001740.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001746.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001748.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001755.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001757.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001758.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001759.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001767.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001770.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001772.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001776.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001780.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001786.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001790.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001796.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/inference/001804.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000000.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000001.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000002.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000003.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000004.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000005.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000006.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000007.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000008.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000009.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000010.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000011.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000012.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000013.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000014.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000015.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000016.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000017.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000018.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000019.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000020.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000021.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000022.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000023.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000024.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000025.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000026.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000027.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000028.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000029.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000030.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000031.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000032.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000033.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000034.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000035.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000036.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000037.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000038.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000039.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000040.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000041.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000042.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000043.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000044.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000045.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000046.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000047.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000048.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000049.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000050.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000051.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000052.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000053.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000054.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000055.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/train/000056.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000057.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000058.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000059.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000060.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000061.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000062.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000063.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000064.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000065.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000066.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000067.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000068.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000069.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000070.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000071.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000072.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000073.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000074.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000075.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000076.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000077.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000078.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000079.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000080.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000081.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000082.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000083.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000084.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000085.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000086.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000087.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000088.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000089.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000090.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000091.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000092.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000093.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000094.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000095.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000096.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000097.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000098.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000099.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000100.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000101.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000102.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000103.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000104.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000105.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000106.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000107.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000108.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000109.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000110.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000111.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000112.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000113.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000114.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000115.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000116.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000117.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000118.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Screw/val/000119.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Screw"
+  },
+  {
+    "path": "Cylinder/inference/000287.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000299.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000302.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000314.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000315.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000318.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000321.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000325.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000328.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000359.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000361.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000363.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000364.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000365.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000366.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000367.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000370.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000383.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000384.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000391.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000396.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000406.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000407.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000421.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000422.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000424.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000425.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000426.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000433.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000438.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000439.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000442.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000449.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000450.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000456.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000457.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000460.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000468.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000471.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000494.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000503.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000509.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000517.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000518.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000526.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000530.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000533.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000534.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000542.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000543.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000546.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000548.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000549.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000555.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000559.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000561.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000565.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000571.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000573.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000577.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000579.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000591.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000595.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000607.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000613.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000616.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000619.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000622.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000625.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000628.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000632.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000638.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000641.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000653.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000654.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000658.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000659.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000660.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000678.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000680.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000682.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000683.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000689.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000693.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000705.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000706.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000708.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000710.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000718.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000719.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000721.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000729.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000732.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000736.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000738.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000742.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000743.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000746.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000748.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000754.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000755.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000766.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000768.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000775.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000776.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000777.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000779.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000784.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000785.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000791.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000793.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000794.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000795.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000796.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000797.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000799.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000804.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000805.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000822.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000824.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000827.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000833.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000836.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000839.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000844.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000850.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000851.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000852.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000854.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000858.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000860.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000864.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000871.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000874.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000875.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000879.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000881.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000885.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000889.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000903.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000905.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000909.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000917.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000918.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000929.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000937.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000939.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000940.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000949.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000950.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000976.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000978.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000981.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000985.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000990.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/000993.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001002.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001005.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001007.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001014.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001019.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001030.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001031.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001038.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001040.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001041.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001045.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001052.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001053.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001059.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001068.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001072.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001076.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001078.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001085.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001090.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001101.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001103.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001117.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001121.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001125.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001127.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001133.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001134.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001139.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001142.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001144.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001152.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001163.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001165.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001174.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001179.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001181.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001186.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001188.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001191.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001204.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001205.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001211.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001215.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001216.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001223.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001240.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001260.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001266.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001285.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001287.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001288.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001290.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001294.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001297.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001300.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001301.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001305.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001307.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001308.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001315.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001317.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001322.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001335.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001340.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001341.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001343.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001345.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001349.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001358.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001369.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001385.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001399.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001420.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001421.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001429.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001431.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001432.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001434.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001444.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001455.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001464.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001465.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001470.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001483.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001494.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001498.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001501.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001507.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001508.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001514.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001517.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/inference/001520.jpg",
+    "label": 0,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000000.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000001.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000002.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000003.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000004.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000005.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000006.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000007.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000008.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000009.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000010.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000011.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000012.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000013.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000014.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000015.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000016.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000017.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000018.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000019.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000020.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000021.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000022.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000023.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000024.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000025.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000026.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000027.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000028.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000029.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000030.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000031.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000032.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000033.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000034.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000035.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000036.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000037.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000038.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000039.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000040.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000041.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000042.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000043.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000044.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000045.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000046.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000047.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000048.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000049.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000050.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000051.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000052.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000053.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000054.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000055.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000056.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000057.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000058.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000059.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000060.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000061.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000062.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000063.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000064.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000065.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000066.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000067.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000068.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000069.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000070.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000071.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000072.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000073.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000074.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000075.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000076.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000077.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000078.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000079.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000080.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000081.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000082.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000083.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000084.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000085.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000086.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000087.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000088.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000089.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000090.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000091.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000092.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000093.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000094.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000095.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000096.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000097.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000098.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000099.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000100.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000101.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000102.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000103.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000104.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000105.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000106.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000107.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000108.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000109.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000110.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000111.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000112.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000113.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000114.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000115.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000116.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000117.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000118.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000119.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000120.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000121.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000122.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000123.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000124.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000125.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000126.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000127.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000128.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000129.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000130.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000131.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000132.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000133.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000134.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000135.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000136.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/train/000137.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000138.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000139.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000140.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000141.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000142.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000143.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000144.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000145.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000146.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000147.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000148.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000149.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000150.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000151.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000152.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000153.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000154.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000155.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000156.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000157.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000158.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000159.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000160.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000161.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000162.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000163.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000164.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000165.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000166.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000167.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000168.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000169.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000170.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000171.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000172.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000173.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000174.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000175.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000176.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000177.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000178.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000179.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000180.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000181.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000182.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000183.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000184.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000185.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000186.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000187.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000188.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000189.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000190.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000191.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000192.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000193.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000194.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000195.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000196.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000197.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000198.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000199.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000200.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000201.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000202.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000203.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000204.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000205.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000206.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000207.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000208.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000209.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000210.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000211.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000212.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000213.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000214.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000215.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000216.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000217.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000218.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000219.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000220.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000221.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000222.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000223.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000224.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000225.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000226.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000227.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000228.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000229.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000230.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000231.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000232.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000233.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000234.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000235.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000236.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000237.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000238.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000239.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000240.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000241.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000242.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000243.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000244.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000245.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000246.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000247.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000248.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000249.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000250.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000251.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000252.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000253.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000254.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000255.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000256.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000257.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000258.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000259.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000260.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000261.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000262.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000263.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000264.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000265.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000266.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000267.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000268.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000269.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000270.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000271.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000272.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000273.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000274.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000275.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000276.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000277.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000278.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000279.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000280.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000281.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  },
+  {
+    "path": "Cylinder/val/000282.jpg",
+    "label": 1,
+    "mask": null,
+    "category": "Cylinder"
+  }
+]

@@ -22,15 +22,20 @@ from .base import DatasetSplit, DefectDataset, read_manifest
 class MVTecDataset(DefectDataset):
     name = "mvtec"
 
-    def __init__(self, root: Path, categories: Optional[list[str]] = None):
+    def __init__(self, root: Path, categories: Optional[list[str]] = None,
+                 all_categories: bool = False):
+        """all_categories reads manifest_all_*.json (every category) instead of
+        the benchmark manifests (config.MVTEC_CATEGORIES only)."""
         self.root = Path(root)
         available = sorted(p.name for p in self.root.iterdir()
                            if p.is_dir() and not p.name.startswith("."))
         self.categories = categories if categories is not None else available
+        self.prefix = "all_" if all_categories else ""
 
     def _from_manifest(self, name: str) -> DatasetSplit:
         wanted = set(self.categories)
-        records = [r for r in read_manifest(self.root, name) if r["category"] in wanted]
+        records = [r for r in read_manifest(self.root, self.prefix + name)
+                   if r["category"] in wanted]
         imgs = [self.root / r["path"] for r in records]
         labels = [r["label"] for r in records]
         masks = [(self.root / r["mask"] if r.get("mask") else None) for r in records]

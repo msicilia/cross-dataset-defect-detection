@@ -30,6 +30,9 @@ import config as cfg
 from analyze_significance import holm, paired_test
 
 ARMS = ["baseline", "gray", "equalised", "lowres"]
+# Tested against the baseline on its own, outside the Holm family of the
+# three comparisons above.
+EXTRA_ARMS = ["clipped"]
 
 
 def auroc(path: Path) -> float:
@@ -70,7 +73,7 @@ def main() -> None:
     pairs = [(s, t) for s in datasets for t in datasets]
     out = {"seeds": cfg.CONFOUNDER_SEEDS, "arms": {}}
     print(f"{'arm':10s} {'in-dist':>8s} {'cross':>8s} {'gap':>8s}")
-    for arm in ARMS:
+    for arm in ARMS + EXTRA_ARMS:
         check_seeds(root / arm, cfg.CONFOUNDER_SEEDS)
         cells = {f"{s}__{t}": [auroc(root / arm / f"seed{seed}" / f"{s}__{t}" / "result.json")
                                for seed in cfg.CONFOUNDER_SEEDS] for s, t in pairs}
@@ -102,6 +105,13 @@ def main() -> None:
         for arm, r in tests.items():
             print(f"    {arm:10s} mean_diff={r['mean_diff']:+.4f} t={r['t']:+.2f} "
                   f"p={r['p']:.4f} p_holm={r['p_holm']:.4f}")
+        extra = {arm: paired_test(out["arms"][arm]["gap"]["per_seed"], base)
+                 for arm in EXTRA_ARMS}
+        out["extra_gap_vs_baseline"] = extra
+        print("  separate comparison (uncorrected):")
+        for arm, r in extra.items():
+            print(f"    {arm:10s} mean_diff={r['mean_diff']:+.4f} t={r['t']:+.2f} "
+                  f"p={r['p']:.4f}")
 
     dest = args.results_dir / "confounders.json"
     write_json(dest, out)

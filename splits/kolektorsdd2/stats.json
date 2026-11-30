@@ -1,0 +1,20 @@
+{
+  "train_normal": 2085,
+  "train_defective_unused": 246,
+  "test_normal": 894,
+  "test_defective": 110,
+  "has_pixel_masks": true,
+  "image_stats": {
+    "width": {
+      "min": 201,
+      "max": 238,
+      "mean": 229
+    },
+    "height": {
+      "min": 601,
+      "max": 657,
+      "mean": 636
+    },
+    "sampled": 500
+  }
+}

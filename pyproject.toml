@@ -1,6 +1,6 @@
 [project]
 name = "cross-dataset-defect-detection"
-version = "1.2.0"
+version = "3.0.0"
 description = "Cross-dataset generalisation benchmark for unsupervised defect detection with vision foundation models"
 readme = "README.md"
 requires-python = ">=3.9"

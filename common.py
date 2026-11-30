@@ -12,7 +12,7 @@ from pathlib import Path
 import numpy as np
 
 import config as cfg
-from datasets import MVTecDataset, SDNETDataset, VISIONDataset
+from datasets import KSDD2Dataset, MVTecDataset, SDNETDataset, VISIONDataset
 
 
 def pick_device(requested: str | None = None) -> str:
@@ -37,6 +37,8 @@ def build_dataset(name: str):
         return SDNETDataset(root)
     if name == "vision":
         return VISIONDataset(root, categories=cfg.VISION_CATEGORIES)
+    if name == "ksdd2":
+        return KSDD2Dataset(root)
     raise ValueError(f"unknown dataset: {name}")
 
 

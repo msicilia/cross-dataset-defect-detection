@@ -8,11 +8,26 @@ DATASET_PATHS = {
     "sdnet":  DATA_ROOT / "sdnet2018",
     "mvtec":  DATA_ROOT / "mvtec_anomaly_detection",
     "vision": DATA_ROOT / "vision_dataset",
+    "ksdd2":  DATA_ROOT / "kolektorsdd2",
 }
+# Photograph folds of SDNET2018 (preprocess.py --sdnet-folds, run_sdnet_folds.py):
+# <root>/fold<k>/ is a dataset root with manifests and links to the images.
+SDNET_FOLDS_ROOT = DATA_ROOT / "sdnet2018_folds"
+# The benchmark datasets. Every analysis of the main matrix uses these three.
 DATASETS = ["sdnet", "mvtec", "vision"]
+# External validation dataset: scored against the benchmark datasets in both
+# directions, and reported separately from the main matrix.
+EXTERNAL_DATASETS = ["ksdd2"]
+ALL_DATASETS = DATASETS + EXTERNAL_DATASETS
 
 # Two metallic objects (metal_nut, screw) and three flat textures.
 MVTEC_CATEGORIES = ["metal_nut", "screw", "tile", "wood", "grid"]
+# All MVTec AD categories, for the morphology-versus-material experiment
+# (run_morphology.py); preprocess.py writes their manifests separately
+# (manifest_all_*.json), so the benchmark manifests keep MVTEC_CATEGORIES only.
+MVTEC_ALL_CATEGORIES = ["bottle", "cable", "capsule", "carpet", "grid", "hazelnut",
+                        "leather", "metal_nut", "pill", "screw", "tile", "toothbrush",
+                        "transistor", "wood", "zipper"]
 
 # The VISION metallic subsets used.
 VISION_CATEGORIES = ["Casting", "Ring", "Screw", "Cylinder"]
@@ -87,9 +102,13 @@ WINCLIP = {"batch_size": 8}
 
 # ── experiments ───────────────────────────────────────────────────────────────
 SEEDS = [0, 1, 2, 3, 4]
+# Seed-sufficiency check (analyze_seeds.py): five further seeds of the main
+# matrix for the detectors below. The tables use SEEDS only.
+EXTRA_SEEDS = [5, 6, 7, 8, 9]
+EXTRA_SEED_METHODS = ["dino_patchcore_base", "patchcore", "spade", "padim"]
 SUBSET_SEEDS = [0, 1, 2]     # mixed-source and reference-set-size experiments
 CONFOUNDER_SEEDS = [0, 1, 2, 3, 4]   # confounder ablation
 # Label-stratified cap on target test sets in the contamination, proportion,
-# MVTec-split and confounder experiments; only SDNET2018 exceeds it.
+# MVTec-split, morphology and confounder experiments; only SDNET2018 exceeds it.
 MAX_TEST = 2000
 RESULTS_DIR = Path("results")

@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
-# Places the three datasets under data/ and checks their file counts.
+# Places the four datasets under data/ and checks their file counts.
 #
-#   SDNET2018  manual download (instructions printed if absent)
-#   MVTec AD   manual download (instructions printed if absent)
-#   VISION     downloaded from Hugging Face if absent (requires huggingface_hub
-#              and, if the dataset is gated for your account, prior access
-#              approval and `huggingface-cli login`)
+#   SDNET2018     manual download (instructions printed if absent)
+#   MVTec AD      manual download (instructions printed if absent)
+#   VISION        downloaded from Hugging Face if absent (requires huggingface_hub
+#                 and, if the dataset is gated for your account, prior access
+#                 approval and `huggingface-cli login`)
+#   KolektorSDD2  downloaded from data.vicos.si if absent (external validation)
 #
 # Usage (from the code directory):  bash setup_data.sh
 # Exits non-zero if any dataset is missing or incomplete.
@@ -16,6 +17,7 @@ DATA_DIR=data
 SDNET_DIR="$DATA_DIR/sdnet2018"
 MVTEC_DIR="$DATA_DIR/mvtec_anomaly_detection"
 VISION_DIR="$DATA_DIR/vision_dataset"
+KSDD2_DIR="$DATA_DIR/kolektorsdd2"
 mkdir -p "$DATA_DIR"
 
 status=0
@@ -120,6 +122,24 @@ for spec in Casting:108:102:3510 Ring:90:84:928 Screw:114:126:3396 Cylinder:276:
   expect "$cat/val" "$(count "$VISION_DIR/$cat/val" '*.jpg')" "$n_val"
   expect "$cat/inference" "$(count "$VISION_DIR/$cat/inference" '*.jpg')" "$n_inf"
 done
+
+# ── KolektorSDD2 (external validation) ───────────────────────────────────────
+echo "KolektorSDD2"
+if [ ! -d "$KSDD2_DIR/train" ]; then
+  echo "  downloading from data.vicos.si (CC BY-NC-SA 4.0)"
+  mkdir -p "$KSDD2_DIR"
+  if curl -fsSL -o "$KSDD2_DIR/KolektorSDD2.zip" \
+       https://data.vicos.si/datasets/KSDD/KolektorSDD2.zip; then
+    unzip -q "$KSDD2_DIR/KolektorSDD2.zip" -d "$KSDD2_DIR"
+    rm "$KSDD2_DIR/KolektorSDD2.zip"
+  else
+    status=1
+    echo "  Download failed; get it from https://www.vicos.si/resources/kolektorsdd2/"
+  fi
+fi
+# Images and their _GT masks; train/ includes one duplicate pair ("10301 (copy)").
+expect "train" "$(count "$KSDD2_DIR/train" '*.png')" 4664
+expect "test" "$(count "$KSDD2_DIR/test" '*.png')" 2008
 
 echo
 if [ "$status" -ne 0 ]; then

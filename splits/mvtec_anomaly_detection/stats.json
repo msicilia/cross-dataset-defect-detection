@@ -1,0 +1,26 @@
+{
+  "categories": [
+    "metal_nut",
+    "screw",
+    "tile",
+    "wood",
+    "grid"
+  ],
+  "train_normal": 1281,
+  "test_normal": 136,
+  "test_defective": 413,
+  "has_pixel_masks": true,
+  "image_stats": {
+    "width": {
+      "min": 700,
+      "max": 1024,
+      "mean": 923
+    },
+    "height": {
+      "min": 700,
+      "max": 1024,
+      "mean": 923
+    },
+    "sampled": 500
+  }
+}

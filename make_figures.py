@@ -58,12 +58,15 @@ def auroc(path: Path) -> float:
     return float(json.loads(path.read_text())["image_auroc"])
 
 
-def check_seeds(directory: Path, expected: list[int]) -> None:
+def check_seeds(directory: Path, expected: list[int], allow_extra: bool = False) -> None:
+    """The directory holds the expected seeds; with allow_extra, possibly more
+    (the benchmark directories also hold cfg.EXTRA_SEEDS)."""
     if not directory.is_dir():
         raise FileNotFoundError(f"missing directory: {directory}")
     found = sorted(int(m.group(1)) for p in directory.iterdir()
                    if (m := re.fullmatch(r"seed(\d+)", p.name)))
-    if found != sorted(expected):
+    ok = set(expected) <= set(found) if allow_extra else found == sorted(expected)
+    if not ok:
         raise RuntimeError(f"{directory}: seeds {found}, expected {sorted(expected)}")
 
 
@@ -140,7 +143,7 @@ def detector_gap(raw: Path, method: str, uses_references: bool) -> dict:
         mean = st.mean(values)
         return {"seeds": [0], "in_distribution": mean, "cross_dataset": mean,
                 "gap": 0.0, "gap_sd": None}
-    check_seeds(d, cfg.SEEDS)
+    check_seeds(d, cfg.SEEDS, allow_extra=True)
     ind, cro = [], []
     for s in cfg.SEEDS:
         if (d / f"seed{s}" / f"none__{datasets[0]}").exists():

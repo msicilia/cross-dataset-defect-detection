@@ -7,6 +7,9 @@ reference and test images:
     gray        colour removed, kept as three channels
     equalised   histogram equalisation of the luminance channel, chroma kept
     lowres      downsampled to 64x64 and back to the loaded size
+    clipped     luminance clipped at the image's own 90th percentile, chroma
+                kept, which flattens specular highlights
+                (analyze_confounders.py tests it apart from the first three)
 
 Reference banks follow the main benchmark (up to 500 images drawn by the
 detector with the run seed); test sets are capped at --max-test by
@@ -21,6 +24,7 @@ from __future__ import annotations
 
 import argparse
 
+import numpy as np
 from PIL import Image, ImageOps
 
 import config as cfg
@@ -46,7 +50,19 @@ def _lowres(img: Image.Image) -> Image.Image:
     return img.resize((LOWRES_SIZE, LOWRES_SIZE), Image.BILINEAR).resize(img.size, Image.BILINEAR)
 
 
-ARMS = {"baseline": None, "gray": _gray, "equalised": _equalised, "lowres": _lowres}
+CLIP_PERCENTILE = 90
+
+
+def _clipped(img: Image.Image) -> Image.Image:
+    y, cb, cr = img.convert("YCbCr").split()
+    lum = np.asarray(y)
+    cap = np.percentile(lum, CLIP_PERCENTILE)
+    y = Image.fromarray(np.minimum(lum, cap).astype(np.uint8))
+    return Image.merge("YCbCr", (y, cb, cr)).convert("RGB")
+
+
+ARMS = {"baseline": None, "gray": _gray, "equalised": _equalised, "lowres": _lowres,
+        "clipped": _clipped}
 
 
 def cell_config(arm: str, seed: int, source: str, target: str, max_test: int | None) -> dict:

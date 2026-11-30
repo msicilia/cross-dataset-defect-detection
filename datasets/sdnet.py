@@ -1,10 +1,11 @@
 """SDNET2018 loader.
 
 Reads manifest_train.json / manifest_test.json written by preprocess.py. The
-split pools the three subsets (decks D, pavements P, walls W) and partitions the
-uncracked and the cracked images 80/20 each, once, with seed 0; every run uses
-this same split. Reference images are the uncracked 80%; the test split is the
-uncracked and cracked 20%.
+split is by photograph: within each subset (decks D, pavements P, walls W) the
+original photographs are partitioned 80/20 once, with seed 0, and every run
+uses this same split. Reference images are the uncracked patches of the 80%
+photographs; the test split is every patch, uncracked or cracked, of the 20%
+photographs, so no photograph contributes to both sides.
 
 Directory layout:
     <root>/D/CD, D/UD, P/CP, P/UP, W/CW, W/UW   (C = cracked, U = uncracked)

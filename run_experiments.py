@@ -176,7 +176,8 @@ def run(methods: list[str], datasets: list[str], seeds: list[int], device: str) 
 def parse_args():
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--methods", nargs="+", choices=METHODS, default=PAPER_METHODS)
-    p.add_argument("--datasets", nargs="+", choices=cfg.DATASETS, default=cfg.DATASETS)
+    p.add_argument("--datasets", nargs="+", choices=cfg.ALL_DATASETS, default=cfg.DATASETS,
+                   help="add ksdd2 for the external-validation cells")
     p.add_argument("--seeds", nargs="+", type=int, default=cfg.SEEDS,
                    help="reference-sampling seeds (ignored by reference-free methods)")
     p.add_argument("--device", default=None,

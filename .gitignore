@@ -1,6 +1,7 @@
 # Datasets (download separately; see README) and experiment outputs
 /data/
-/results/
+/results/*
+!/results/morphology.json
 *.zip
 
 # Python

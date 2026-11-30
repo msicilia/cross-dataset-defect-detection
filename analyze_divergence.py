@@ -245,9 +245,8 @@ def tsne_figure(emb: dict[str, np.ndarray], samples: dict[str, list[Path]], out_
     ax.set_xticks([])
     ax.set_yticks([])
     handles, labels = ax.get_legend_handles_labels()
-    # Below the axes in three columns: beside them it took a third of the width,
-    # leaving the labels unreadable once scaled to one column. The plot has no
-    # tick labels, so the bottom strip has to be reserved explicitly.
+    # Legend below the axes in three columns; the plot has no tick labels, so
+    # the bottom strip is reserved explicitly.
     fig.tight_layout(rect=[0, 0.16, 1, 1])
     fig.legend(handles, labels, frameon=False, fontsize=6, loc="lower center",
                ncol=3, markerscale=1.2, columnspacing=1.0, handletextpad=0.4,

@@ -53,12 +53,15 @@ def auroc(path: Path) -> float:
     return float(json.loads(path.read_text())["image_auroc"])
 
 
-def check_seeds(directory: Path, expected: list[int]) -> None:
+def check_seeds(directory: Path, expected: list[int], allow_extra: bool = False) -> None:
+    """The directory holds the expected seeds; with allow_extra, possibly more
+    (the single-source benchmark directories also hold cfg.EXTRA_SEEDS)."""
     if not directory.is_dir():
         raise FileNotFoundError(f"missing directory: {directory}")
     found = sorted(int(m.group(1)) for p in directory.iterdir()
                    if (m := re.fullmatch(r"seed(\d+)", p.name)))
-    if found != sorted(expected):
+    ok = set(expected) <= set(found) if allow_extra else found == sorted(expected)
+    if not ok:
         raise RuntimeError(f"{directory}: seeds {found}, expected {sorted(expected)}")
 
 
@@ -76,7 +79,7 @@ def summarise(values: list[float]) -> dict:
 def mixed_source(raw: Path) -> dict:
     single_root = raw / "dino_patchcore_base"
     mixed_root = raw / "dino_patchcore_mixed"
-    check_seeds(single_root, cfg.SEEDS)
+    check_seeds(single_root, cfg.SEEDS, allow_extra=True)
     check_seeds(mixed_root, cfg.SUBSET_SEEDS)
     datasets = cfg.DATASETS
 

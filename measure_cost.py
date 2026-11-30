@@ -18,7 +18,7 @@ Reference-free detectors (WinCLIP, CLIP-ZS) are measured once with n_ref = 0.
 PaDiM at n_ref <= n_dims is recorded as not applicable.
 
 The default reference-set sizes are 100, 250 and PATCHCORE["max_train_images"],
-the bank size of the benchmark and the row read by make_tables.py. Larger sizes
+the bank size of the benchmark and the row reported in the paper. Larger sizes
 are rejected, since the detectors cap their reference set at that value.
 
 The measurement configuration (dataset, seed, n_test, ref_sizes, methods,
@@ -148,7 +148,7 @@ def main() -> None:
     if max(ref_sizes) > MAX_REF:
         ap.error(f"--ref-sizes must not exceed PATCHCORE['max_train_images'] = {MAX_REF}")
     if MAX_REF not in ref_sizes:
-        print(f"note: n_ref={MAX_REF} is not measured; make_tables.py needs it")
+        print(f"note: n_ref={MAX_REF} is not measured; the paper reports it")
 
     config = {"dataset": DATASET, "seed": SEED, "n_test": a.n_test,
               "ref_sizes": ref_sizes, "methods": a.methods, "device": device,
